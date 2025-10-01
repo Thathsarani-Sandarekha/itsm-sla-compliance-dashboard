@@ -39,14 +39,6 @@ The dashboard identifies gaps across **departments, ticket priorities, and globa
 ## 📊 Dashboard Preview
 <img width="1439" height="802" alt="Screenshot 2025-10-01 182557" src="https://github.com/user-attachments/assets/fc0d67b1-4846-4822-bf96-4c7245c25d55" />
 
-
----
-
-## 📂 Files
-- `ITSM_SLA_Dashboard.pbix` – Power BI dashboard file  
-- `ITSM_SLA_Dashboard.pdf` – Exported PDF version  
-- `dataset_link.txt` – Kaggle dataset reference  
-
 ---
 
 ## 🔎 Insights
