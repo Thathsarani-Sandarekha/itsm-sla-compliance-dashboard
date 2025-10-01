@@ -30,22 +30,12 @@ The dashboard identifies gaps across **departments, ticket priorities, and globa
 - **Power BI Desktop**
   - Power Query for data cleaning and transformation
   - DAX for SLA calculations and KPIs
-- **Excel** – data pre-processing
-- **Dataset** – Kaggle IT Incident Log
 - **GitHub** – project documentation
 
 ---
 
 ## 📊 Dashboard Preview
 <img width="1439" height="802" alt="Screenshot 2025-10-01 182557" src="https://github.com/user-attachments/assets/fc0d67b1-4846-4822-bf96-4c7245c25d55" />
-
----
-
-## 🔎 Insights
-- SLA compliance was achieved in only **~25% of months**, with recurring violations in medium and low-priority tickets.  
-- High-priority tickets maintained better SLA compliance (close to target).  
-- Regional analysis revealed performance gaps in **Italy, Spain, and Latvia**, with SLA % below 70%.  
-- **Change and Incident tickets** were most prone to SLA breaches, while **Problem tickets** performed better.  
 
 ---
 
