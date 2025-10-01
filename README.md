@@ -1,4 +1,5 @@
-<img width="1439" height="802" alt="Screenshot 2025-10-01 182557" src="https://github.com/user-attachments/assets/d5179f79-bb8a-4240-a58b-0aac5653384a" /># 📊 ITSM SLA Compliance Dashboard (Power BI)
+# 📊 ITSM SLA Compliance Dashboard (Power BI)
+<img width="1439" height="802" alt="Screenshot 2025-10-01 182557" src="https://github.com/user-attachments/assets/d5179f79-bb8a-4240-a58b-0aac5653384a" />
 
 ## 📌 Project Overview
 This project presents a **Power BI dashboard** analyzing **Service Level Agreement (SLA) compliance** in IT Service Management (ITSM).  
@@ -63,9 +64,10 @@ The dashboard identifies gaps across **departments, ticket priorities, and globa
 
 ---
 
-## 📌 Author
-👩‍💻 **Thathsarani Sandarekha**  
-AI & Data Science | Power BI | Data Analytics  
+## 👨‍💻 Author
+
+Built with ❤️ by **Thathsarani Sandarekha**  
+BSc (Hons) AI & Data Science | Aspiring Machine Learning Engineer and Researcher
 
 ---
 
